@@ -1,0 +1,15 @@
+# Compiled binaries and object files
+*.exe
+*.o
+*.out
+*.obj
+*.pdb
+
+# Temporary generated files
+token.txt
+
+# Editor / IDE files
+.vscode/
+*.cbp
+*.depend
+*.layout
